@@ -1,0 +1,43 @@
+body{
+    text-align: center;
+}
+
+footer{
+   background-color: cornflowerblue;
+   color: khaki;
+   border-radius: 2rem;
+}
+footer a{
+    color: khaki;
+}
+
+.contact{
+    text-decoration: none;
+}
+
+.decored{
+    text-decoration: underline;
+}
+
+header a{
+ background-color: mediumorchid;
+ border-radius: 2rem;
+ color: lightgreen;
+ display: inline-block;
+ padding: 0.3rem;
+ line-height: 0;
+}
+
+header{
+    background-color: lightgreen;
+    color: mediumorchid;
+    border-radius: 2rem;
+}
+
+h2{
+    padding-bottom: 1rem;
+}
+img{
+    border-radius: 2rem;
+    height: 1.7rem;
+}
