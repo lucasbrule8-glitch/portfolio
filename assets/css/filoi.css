@@ -1,5 +1,6 @@
 body{
     text-align: center;
+    background-color: aliceblue;
 }
 
 footer{
@@ -24,8 +25,8 @@ header a{
  border-radius: 2rem;
  color: lightgreen;
  display: inline-block;
- padding: 0.3rem;
  line-height: 0;
+ padding: 0.3rem;
 }
 
 header{
@@ -40,4 +41,38 @@ h2{
 img{
     border-radius: 2rem;
     height: 1.7rem;
+}
+p{
+    font-size: 1.5rem;
+}
+.page {
+  display: grid;
+  gap: 2rem;
+  font-size: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+
+}
+
+h4{
+  font-size: 2rem;
+}
+
+hgroup p {
+  font-size: 1rem;
+}
+
+.image {
+  width: 17rem;
+  height: 13rem;
+  border-radius: 3rem;
+  padding: 1rem;
+}
+
+.vid{
+    border-radius: 1.5rem;
+    height: 8rem;    
+}
+.carteVID{
+    background-color: brown;
 }
