@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<!--   le formulaire est envoyé sans nom  et avec une adresse mail incorecte -> des formulaires peuvent être envoyés avec de fausses informations       
+   en post les données sont envoyées à travers le formulaire et en get le données sont envoyées à travers et sont alors visibles dans la barre d'adresse 
+-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire de contact</title>
+    <link rel="stylesheet" href="code.css">
+</head>
+<body>
+  <h1>Formulaire de contact</h1>
+  <h2>Afin de me contacter, veuillez remplir le formulaire ci dessous : </h2>
+    <form action="#" method="POST">
+      <fieldset class="box">
+        <legend>Votre identité</legend>
+        <div>
+          <label for="name">nom : </label>
+          <input type="text" id="name" name="name" minlength="2" maxlength="40" required>
+        </div>
+
+        <div>
+          <label for="surname">prénom : </label>
+          <input type="text" id="surname" name="surname" minlength="2" maxlength="40" required>
+        </div>
+
+        <div>
+          <label for="email">adresse e-mail : </label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div>
+          <label for="phone_number">téléphone : </label>
+          <input type="tel" id="phone_number" name="phone_number" pattern="0[0-9]{9}">
+        </div>
+
+      </fieldset>
+      <fieldset>
+        <legend>Préférences </legend>
+
+        <label for="Subject">Raison du contact : </label>
+        <select name="Subject" id="Subject">
+          <option value=""></option>
+          <option value=""></option>
+          <option value=""></option>
+        </select>
+      </fieldset>
+      <fieldset>
+        <legend>Pour m'adresser un message : </legend>
+
+        <textarea id="message" name="message" minlength="20" cols="50" placeholder="votre message" required></textarea>
+
+      </fieldset>
+      <div id="conditions">
+        <label for="TermsandConditions"> J'accepte le règlement : </label>
+        <input type="checkbox" name="TermsandConditions" id="TermsandConditions">
+      </div>
+      
+        <button type="submit">Envoyer le formulaire</button>
+        <button type="reset">effacer le formulaire</button>
+          
+    </form>
+</body>
+</html>
+
