@@ -158,3 +158,16 @@ li{
 fieldset div{
     padding: 0.1rem;
 }
+
+#photo_moi{    
+    height: 6rem;
+}
+
+a:hover {
+    color:chocolate;
+    text-decoration: underline;
+}
+
+a:active {
+    color:#ff4500;
+}
