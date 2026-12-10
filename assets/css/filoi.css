@@ -71,12 +71,10 @@ hgroup p {
 
 .vid{
     border-radius: 1.5rem;
-    height: 8rem;    
+    height: 8rem;  
+    padding: 1rem;  
 }
 
-.carteVID{
-    background-color: brown;
-}
 
 .box{
     display: flex;
@@ -114,4 +112,14 @@ background-color: pink;
 
 #conditions{
     margin: 1rem;
+}
+
+footer>p{
+    font-size: 1rem;
+    margin: 5px;
+}
+
+.carte{
+    background-color: #4FDAE4;
+    border-radius: 1rem;
 }
