@@ -1,8 +1,5 @@
 <!DOCTYPE html>
 <html lang="fr">
-<!--   le formulaire est envoyé sans nom  et avec une adresse mail incorecte -> des formulaires peuvent être envoyés avec de fausses informations       
-   en post les données sont envoyées à travers le formulaire et en get le données sont envoyées à travers et sont alors visibles dans la barre d'adresse 
--->
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -51,9 +48,10 @@
 
         <label for="Subject">Raison du contact : </label>
         <select name="Subject" id="Subject">
-          <option value=""></option>
-          <option value=""></option>
-          <option value=""></option>
+          <option value="recrutement">demande d'embauche / recrutement</option>
+          <option value="service">demande de service</option>
+          <option value="info">demande d'information</option>
+          <option value="other">autre</option>
         </select>
       </fieldset>
       <fieldset>
@@ -63,7 +61,7 @@
 
       </fieldset>
       <div id="conditions">
-        <label for="TermsandConditions"> J'accepte le règlement : </label>
+        <label for="TermsandConditions"> J'accepte l'utilisation de mes données à des fins de contact : </label>
         <input type="checkbox" name="TermsandConditions" id="TermsandConditions">
       </div>
       <button type="submit">Envoyer le formulaire</button>

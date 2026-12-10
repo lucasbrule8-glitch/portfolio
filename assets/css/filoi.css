@@ -1,6 +1,7 @@
 body{
     text-align: center;
     background-color: aliceblue;
+
 }
 
 footer{
@@ -35,16 +36,19 @@ header{
     border-radius: 2rem;
 }
 
-h2{
+header h2{
     padding-bottom: 1rem;
 }
+
 img{
     border-radius: 2rem;
     height: 1.7rem;
 }
+
 p{
     font-size: 1.5rem;
 }
+
 .page {
   display: grid;
   gap: 2rem;
@@ -79,18 +83,24 @@ hgroup p {
 .box{
     display: flex;
     flex-direction: column;
-    padding-bottom: 0px;
+    padding: 0px;
 }
+
 h4{
     padding: 0px;
     margin: 0px;
 }
+
 h3{
     margin-bottom: 0px;
 }
 
-#nd_div{
+#st_div{
     margin-top: 0px;
+}
+
+#nd_div{
+    margin: 0px;
 }
 
 .paraf{
@@ -122,4 +132,20 @@ footer>p{
 .carte{
     background-color: #4FDAE4;
     border-radius: 1rem;
+}
+
+table, th, td {
+    border-collapse: collapse;
+    border: 1px solid #000000;
+    padding: 1rem 1.2rem;
+}
+
+caption{
+    padding: 1rem;
+}
+
+#table{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
 }
