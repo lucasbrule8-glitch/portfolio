@@ -1,7 +1,6 @@
 body{
     text-align: center;
     background-color: aliceblue;
-
 }
 
 footer{
@@ -46,7 +45,7 @@ img{
 }
 
 p{
-    font-size: 1.5rem;
+    font-size: 1rem;
 }
 
 .page {
@@ -60,10 +59,6 @@ p{
 
 h4{
   font-size: 2rem;
-}
-
-hgroup p {
-  font-size: 1rem;
 }
 
 .image {
@@ -109,6 +104,7 @@ h3{
 
 #cv{
     height: 7rem;
+    border-radius: 3px;
 }
 
 input:user-valid {
@@ -148,4 +144,17 @@ caption{
     display: flex;
     justify-content: center;
     align-items: center; 
+}
+
+ul{
+    list-style-type: none;
+    margin: 0.4rem;
+}
+
+li{
+    padding: 0.25rem;
+}
+
+fieldset div{
+    padding: 0.1rem;
 }

@@ -1,0 +1,59 @@
+body{
+  background-color: plum;
+}
+
+.page {
+  display: grid;
+  gap: 2rem;
+  font-size: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+
+}
+
+h4{
+  font-size: 2rem;
+}
+
+hgroup p {
+  font-size: 1rem;
+}
+
+.carte1 {
+  background-color: white;
+  padding: 1rem;
+  text-align: center;
+  border-radius: 3rem;
+  width: 20rem;
+}
+
+.carte2 {
+  background-color: silver;
+  padding: 1rem;
+  text-align: center;
+  border-radius: 3rem;
+  width: 20rem;
+}
+
+.carte3 {
+  background-color: gold;
+  padding: 1rem;
+  text-align: center;
+  border-radius: 3rem;
+  width: 20rem;
+}
+
+.carte4 {
+  background-color: #D4AF37;
+  padding: 1rem;
+  text-align: center;
+  border-radius: 3rem;
+  width: 20rem;
+}
+
+.image {
+  width: 17rem;
+  height: 17rem;
+  border-radius: 3rem;
+  padding: 1rem;
+}

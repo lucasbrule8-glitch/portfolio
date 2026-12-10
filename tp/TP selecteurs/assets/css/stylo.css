@@ -1,0 +1,19 @@
+.Gtxt {
+    color: green;
+}
+
+.Rtxt {
+    color: red;
+}
+
+table, th, td {
+    border-collapse: collapse;
+    border: 1px solid #000000;
+    padding: 8px 12px;
+}
+caption{
+    text-align: center;
+ }
+ tfoot tr td {
+    text-align: center;
+ }
